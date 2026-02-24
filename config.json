@@ -1,0 +1,31 @@
+{
+    "telegram": {
+        "bot_token": "YOUR_BOT_TOKEN",
+        "chat_id": "YOUR_CHAT_ID"
+    },
+    "location": {
+        "name": "Pietarsaari",
+        "latitude": 63.6748,
+        "longitude": 22.7032
+    },
+    "camera": {
+        "exposure": 33000,
+        "gain": 128,
+        "white_balance": 4500,
+        "stack_frames": 80,
+        "brightness_alpha": 2.5,
+        "brightness_beta": 10
+    },
+    "detection": {
+        "hsv_lower": [35, 40, 50],
+        "hsv_upper": [85, 255, 255],
+        "green_threshold_percent": 3.0
+    },
+    "scheduling": {
+        "check_interval_minutes": 5,
+        "min_kp_index": 3,
+        "min_sun_depression_deg": 12,
+        "_comment_sun_depression": "12 degrees = nautical twilight; 18 = astronomical twilight. At 63N latitude during aurora season, 12 is a good threshold."
+    },
+    "output_dir": "/tmp/aurora_captures"
+}
